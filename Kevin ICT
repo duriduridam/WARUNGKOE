@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WARUNGKOE</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #fff8f0;
+        }
+        header {
+            background: #c0392b;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #922b21;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 30px;
+            max-width: 900px;
+            margin: auto;
+        }
+        .menu-item {
+            background: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: #c0392b;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>WARUNGKOE</h1>
+    <p>Restoran Masakan Nusantara Lezat & Terjangkau</p>
+</header>
+
+<nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#menu">Menu</a>
+    <a href="#alamat">Alamat</a>
+</nav>
+
+<section id="tentang">
+    <h2>Tentang Kami</h2>
+    <p>WARUNGKOE adalah restoran yang menyajikan hidangan ayam dan bebek dengan cita rasa khas Indonesia. Cocok untuk makan bersama keluarga maupun teman.</p>
+</section>
+
+<section id="menu">
+    <h2>Menu Andalan</h2>
+
+    <div class="menu-item">
+        <h3>🍗 Ayam Bakar</h3>
+        <p>Ayam bakar bumbu khas dengan rasa gurih dan manis.</p>
+    </div>
+
+    <div class="menu-item">
+        <h3>🍗 Ayam Goreng</h3>
+        <p>Ayam goreng renyah di luar, lembut di dalam.</p>
+    </div>
+
+    <div class="menu-item">
+        <h3>🦆 Bebek Bakar</h3>
+        <p>Bebek bakar dengan bumbu rempah pilihan.</p>
+    </div>
+
+    <div class="menu-item">
+        <h3>🦆 Bebek Goreng</h3>
+        <p>Bebek goreng crispy dengan sambal pedas.</p>
+    </div>
+
+</section>
+
+<section id="alamat">
+    <h2>Alamat Kami</h2>
+    <p>
+        Barata, komplek, Jl. Barata Raya No.46A,<br>
+        RT.004/RW.007, Karang Tengah,<br>
+        Kec. Karang Tengah, Kota Tangerang,<br>
+        Banten 15157
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 WARUNGKOE - Semua Hak Dilindungi</p>
+</footer>
+
+</body>
+</html>
